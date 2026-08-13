@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.2.0"
+  },
+  "dependencies": {
+    "@paper-design/shaders-react": "0.0.79",
+    "@vitejs/plugin-react": "^6.0.5",
+    "expo": "^57.0.12",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}

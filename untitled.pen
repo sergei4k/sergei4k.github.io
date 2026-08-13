@@ -1,0 +1,1184 @@
+{
+  "version": "2.17",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "sgymJ",
+      "x": 840,
+      "y": 0,
+      "name": "div",
+      "context": "div",
+      "clip": true,
+      "width": 958,
+      "height": 1076.5,
+      "fill": "#20201e",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "OhN08",
+          "name": "div",
+          "context": "HomePage - div",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "#20201e",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "eKUHD",
+              "name": "nav",
+              "context": "Navigation - nav",
+              "width": "fill_container",
+              "height": 56.5,
+              "stroke": "#55544f",
+              "strokeWidth": {
+                "bottom": 1
+              },
+              "strokeAlignment": "inner",
+              "padding": [
+                18,
+                40,
+                19,
+                40
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E3w79",
+                  "name": "SERGEI IVANOV",
+                  "context": "a",
+                  "fill": "#e8e7e2",
+                  "content": "SERGEI IVANOV",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.56
+                },
+                {
+                  "type": "frame",
+                  "id": "CG8cQ",
+                  "name": "div",
+                  "context": "div",
+                  "gap": 28,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mQvqW",
+                      "name": "WORK",
+                      "context": "a",
+                      "fill": "#b9b8b2",
+                      "content": "WORK",
+                      "lineHeight": 1.33,
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "P2Mn0M",
+                      "name": "ABOUT",
+                      "context": "a",
+                      "fill": "#b9b8b2",
+                      "content": "ABOUT",
+                      "lineHeight": 1.33,
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "X6IrF",
+                      "name": "CONTACT",
+                      "context": "a",
+                      "fill": "#b9b8b2",
+                      "content": "CONTACT",
+                      "lineHeight": 1.33,
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "vlPni",
+                      "name": "PHOTO",
+                      "context": "a",
+                      "fill": "#b9b8b2",
+                      "content": "PHOTO",
+                      "lineHeight": 1.33,
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600",
+                      "letterSpacing": 1.2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yL7jP",
+              "name": "main",
+              "context": "main",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qQiUa",
+                  "name": "section",
+                  "context": "section",
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 440,
+                  "stroke": "#55544f",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    64,
+                    40,
+                    65,
+                    40
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Melyq",
+                      "layoutPosition": "absolute",
+                      "x": 426.31,
+                      "y": -65,
+                      "name": "div",
+                      "context": "ShaderMount - div",
+                      "opacity": 0.4,
+                      "width": 531.69,
+                      "height": 600,
+                      "fill": {
+                        "type": "color",
+                        "color": "#000000",
+                        "enabled": true,
+                        "blendMode": "difference"
+                      },
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "qSE38",
+                          "x": 0,
+                          "y": 0,
+                          "name": "canvas",
+                          "context": "canvas",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/embedded-image.png",
+                            "mode": "stretch"
+                          },
+                          "width": "fill_container(531.69)",
+                          "height": 600
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "igbY8",
+                      "name": "div",
+                      "context": "div",
+                      "layout": "vertical",
+                      "gap": 18,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "a9aeUd",
+                          "name": "SOFTWARE DEVELOPER",
+                          "context": "p",
+                          "fill": "#deddd7",
+                          "textGrowth": "fixed-width",
+                          "width": 741,
+                          "content": "SOFTWARE DEVELOPER",
+                          "lineHeight": 1.33,
+                          "textAlign": "center",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.44
+                        },
+                        {
+                          "type": "text",
+                          "id": "qv8GE",
+                          "name": "I build end-to-end systems and make mobi",
+                          "context": "h1",
+                          "fill": "#e8e7e2",
+                          "textGrowth": "fixed-width-height",
+                          "width": 741,
+                          "height": 101.19,
+                          "content": "I build end-to-end systems and make mobile apps.",
+                          "lineHeight": 1.1,
+                          "textAlign": "center",
+                          "fontFamily": "Instrument Serif",
+                          "fontSize": 46,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wXPkY",
+                  "name": "section",
+                  "context": "section",
+                  "width": "fill_container",
+                  "stroke": "#55544f",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "layout": "vertical",
+                  "gap": 22,
+                  "padding": [
+                    40,
+                    40,
+                    41,
+                    40
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ohXma",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "gap": 24,
+                      "justifyContent": "space_between",
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NZ1fi",
+                          "name": "div",
+                          "context": "div",
+                          "height": 56,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y49TK",
+                              "name": "SELECTED WORK",
+                              "context": "p",
+                              "fill": "#deddd7",
+                              "content": "SELECTED WORK",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.44
+                            },
+                            {
+                              "type": "text",
+                              "id": "y6iLOs",
+                              "name": "Software projects",
+                              "context": "h2",
+                              "fill": "#e8e7e2",
+                              "content": "Software projects",
+                              "lineHeight": 1.23,
+                              "fontFamily": "Inter",
+                              "fontSize": 26,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "m14qG",
+                          "name": "Interfaces / systems / tools",
+                          "context": "p",
+                          "fill": "#b9b8b2",
+                          "content": "Interfaces / systems / tools",
+                          "lineHeight": 1.2,
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MLaBl",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "stroke": "#55544f",
+                      "strokeWidth": {
+                        "top": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "padding": [
+                        1,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tFzpE",
+                          "name": "article",
+                          "context": "Project - article",
+                          "width": "fill_container",
+                          "stroke": "#55544f",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 32,
+                          "padding": [
+                            16,
+                            0,
+                            17,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "VIqp3",
+                              "name": "div",
+                              "context": "div",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "U2t3a5",
+                                  "name": "StrikeFeed App",
+                                  "context": "h3",
+                                  "fill": "#e8e7e2",
+                                  "content": "StrikeFeed App",
+                                  "lineHeight": 1.22,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "DStk4",
+                                  "name": "- Mobile app focused on connecting fishi",
+                                  "context": "p",
+                                  "fill": "#b9b8b2",
+                                  "content": "- Mobile app focused on connecting fishing enthusiasts.\n- Features public catch map, social feed, and weather forecasting\n- Published on App Store and Play Store",
+                                  "lineHeight": 1.2,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "YYe61",
+                              "name": "REACT NATIVE | EXPO | POCKETBASE",
+                              "context": "p",
+                              "height": 80,
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SPt00",
+                                  "fill": "#b9b8b2",
+                                  "content": "REACT NATIVE | EXPO | POCKETBASE",
+                                  "lineHeight": 1.33,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q3MV4Z",
+                          "name": "article",
+                          "context": "Project - article",
+                          "width": "fill_container",
+                          "stroke": "#55544f",
+                          "strokeWidth": {
+                            "bottom": 1
+                          },
+                          "strokeAlignment": "inner",
+                          "gap": 32,
+                          "padding": [
+                            16,
+                            0,
+                            17,
+                            0
+                          ],
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ty9j3",
+                              "name": "div",
+                              "context": "div",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IDuOf",
+                                  "name": "Developer tooling",
+                                  "context": "h3",
+                                  "fill": "#e8e7e2",
+                                  "content": "Developer tooling",
+                                  "lineHeight": 1.22,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ErgUp",
+                                  "name": "Utilities and experiments for recurring ",
+                                  "context": "p",
+                                  "fill": "#b9b8b2",
+                                  "content": "Utilities and experiments for recurring workflows.",
+                                  "lineHeight": 1.2,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Z9ui4c",
+                              "name": "AUTOMATION · CLI",
+                              "context": "p",
+                              "height": 44,
+                              "layout": "vertical",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ykxjq",
+                                  "fill": "#b9b8b2",
+                                  "content": "AUTOMATION · CLI",
+                                  "lineHeight": 1.33,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FHwGU",
+                  "name": "section",
+                  "context": "section",
+                  "clip": true,
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "padding": [
+                    72,
+                    40,
+                    40,
+                    40
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k8Vpe",
+                      "layoutPosition": "absolute",
+                      "x": 0,
+                      "y": -28,
+                      "name": "div",
+                      "context": "ShaderMount - div",
+                      "opacity": 0.1,
+                      "width": "fill_container(958)",
+                      "height": 286,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "ZyhQa",
+                          "x": 0,
+                          "y": 0,
+                          "name": "canvas",
+                          "context": "canvas",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "images/embedded-image-1.png",
+                            "mode": "stretch"
+                          },
+                          "width": "fill_container(958)",
+                          "height": 286
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YiO0i",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CVGy5",
+                          "name": "CONTACT",
+                          "context": "p",
+                          "fill": "#deddd7",
+                          "content": "CONTACT",
+                          "lineHeight": 1.33,
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.44
+                        },
+                        {
+                          "type": "text",
+                          "id": "EaoCg",
+                          "name": "sergei.ivanov@stonybrook.edu",
+                          "context": "a",
+                          "opacity": 0.7,
+                          "fill": "#e8e7e2",
+                          "content": "sergei.ivanov@stonybrook.edu",
+                          "lineHeight": 1.25,
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "t42vs6",
+                          "name": "serg.ivnv05@gmail.com",
+                          "context": "a",
+                          "opacity": 0.7,
+                          "fill": "#e8e7e2",
+                          "content": "serg.ivnv05@gmail.com",
+                          "lineHeight": 1.25,
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ePMBV",
+                          "name": "github.com/sergei4k",
+                          "context": "a",
+                          "opacity": 0.7,
+                          "fill": "#e8e7e2",
+                          "content": "github.com/sergei4k",
+                          "lineHeight": 1.25,
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "zPHlq",
+      "x": 1838,
+      "y": 0,
+      "name": "div",
+      "context": "div",
+      "clip": true,
+      "width": 1420,
+      "height": 1150.5,
+      "fill": "#20201e",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PFsj7",
+          "name": "nav",
+          "context": "Navigation - nav",
+          "width": "fill_container",
+          "height": 56.5,
+          "stroke": "#55544f",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "padding": [
+            18,
+            56,
+            19,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "WnAEi",
+              "name": "SERGEI IVANOV",
+              "context": "a",
+              "fill": "#e8e7e2",
+              "content": "SERGEI IVANOV",
+              "lineHeight": 1.5,
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1.56
+            },
+            {
+              "type": "frame",
+              "id": "Q5nPd",
+              "name": "div",
+              "context": "div",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vmMFA",
+                  "name": "WORK",
+                  "context": "a",
+                  "fill": "#b9b8b2",
+                  "content": "WORK",
+                  "lineHeight": 1.33,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "K9smJ9",
+                  "name": "ABOUT",
+                  "context": "a",
+                  "fill": "#b9b8b2",
+                  "content": "ABOUT",
+                  "lineHeight": 1.33,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "V9VS1",
+                  "name": "CONTACT",
+                  "context": "a",
+                  "fill": "#b9b8b2",
+                  "content": "CONTACT",
+                  "lineHeight": 1.33,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                },
+                {
+                  "type": "text",
+                  "id": "LXmYd",
+                  "name": "PHOTO",
+                  "context": "a",
+                  "fill": "#e8e7e2",
+                  "content": "PHOTO",
+                  "lineHeight": 1.33,
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uPa0J",
+          "name": "main",
+          "context": "PhotographyPage - main",
+          "width": "fill_container",
+          "layout": "vertical",
+          "padding": [
+            50,
+            72,
+            56,
+            72
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "dhOun",
+              "name": "section",
+              "context": "section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hxlp5",
+                  "name": "header",
+                  "context": "header",
+                  "width": "fill_container",
+                  "height": 94,
+                  "padding": [
+                    0,
+                    0,
+                    30,
+                    0
+                  ],
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q7fuo",
+                      "name": "Photo",
+                      "context": "h1",
+                      "fill": "#e8e7e2",
+                      "content": "Photo",
+                      "lineHeight": 1.07,
+                      "fontFamily": "Instrument Serif",
+                      "fontSize": 60,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "bn7WY",
+                  "name": "div",
+                  "context": "div",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "padding": [
+                    0,
+                    0.02,
+                    0,
+                    0
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ewarw",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "height": 894,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "UbAk1",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "h4f7n8",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/1f545be21b0d2c95.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 250
+                            },
+                            {
+                              "type": "text",
+                              "id": "FaWpn",
+                              "name": "HIDDEN IN GREEN",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "HIDDEN IN GREEN",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w25yxV",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "urfNZ",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/65dcb9e2696dfab8.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 220
+                            },
+                            {
+                              "type": "text",
+                              "id": "xQGm9",
+                              "name": "CITY COURT",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "CITY COURT",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CFN9E",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "jhFEY",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/004b7ff5b3304bae.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 220
+                            },
+                            {
+                              "type": "text",
+                              "id": "uMoaR",
+                              "name": "RESTING PLACE",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "RESTING PLACE",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "f4jbG",
+                          "name": "Shot on FUJIFILM x100V and T50",
+                          "context": "p",
+                          "fill": "#e8e7e2",
+                          "content": "Shot on FUJIFILM x100V and T50",
+                          "lineHeight": 2.13,
+                          "fontFamily": "Instrument Serif",
+                          "fontSize": 30,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "WIDrI",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "height": 894,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pU57a",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "ORUiU",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/1370baa9f8a8b179.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.67,
+                              "height": 250
+                            },
+                            {
+                              "type": "text",
+                              "id": "ldZCP",
+                              "name": "CROSSING",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "CROSSING",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K7KV47",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "dcmtB",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/a277aef4c82c1781.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.67,
+                              "height": 220
+                            },
+                            {
+                              "type": "text",
+                              "id": "SxYWj",
+                              "name": "LEDGE",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "LEDGE",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ure0V",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "mtPDs",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/1f30102972d94126.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.67,
+                              "height": 220
+                            },
+                            {
+                              "type": "text",
+                              "id": "f7jfP",
+                              "name": "CLIFF COLONY",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "CLIFF COLONY",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eMqlo",
+                      "name": "div",
+                      "context": "div",
+                      "width": "fill_container",
+                      "height": 894,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mcJfs",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "MmMOM",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/e0b7f37dad33d905.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 250
+                            },
+                            {
+                              "type": "text",
+                              "id": "gMmRz",
+                              "name": "COASTAL SWELL",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "COASTAL SWELL",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fb6rc",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "s11TN",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/c288ad9262fe6a85.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 320
+                            },
+                            {
+                              "type": "text",
+                              "id": "R9zoY",
+                              "name": "LIBERTY",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "LIBERTY",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o81nU5",
+                          "name": "figure",
+                          "context": "PhotoCard - figure",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "s0JfW",
+                              "name": "img",
+                              "context": "img",
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/localhost/cf88292ae17f212f.jpg",
+                                "mode": "fill"
+                              },
+                              "width": 414.66,
+                              "height": 220
+                            },
+                            {
+                              "type": "text",
+                              "id": "OEuYc",
+                              "name": "COVE",
+                              "context": "figcaption",
+                              "fill": "#b9b8b2",
+                              "content": "COVE",
+                              "lineHeight": 1.33,
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "600",
+                              "letterSpacing": 0.96
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "63a5ed32-0f34-4ebb-9ead-a5df4be08002"
+}

@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import { getNextIndex } from "./gallery.mjs";
 import "./styles.css";
 
+const baseUrl = import.meta.env.BASE_URL;
+
 const links = [
   ["ABOUT", "index.html#about"],
   ["WORK", "index.html#work"],
@@ -12,13 +14,13 @@ const links = [
 ];
 
 const photos = [
-  { src: "/photos/seals-on-rocks.jpg", alt: "Seals gathered on rocks beside clear water", caption: "RESTING PLACE", height: "sm:h-[220px]" },
-  { src: "/photos/kayaks-at-sea.jpg", alt: "Kayakers crossing blue water", caption: "CROSSING", height: "sm:h-[250px]" },
-  { src: "/photos/sea-lion-ledge.jpg", alt: "Sea lions resting on a pale coastal ledge", caption: "LEDGE", height: "sm:h-[220px]" },
-  { src: "/photos/seabirds-at-cliffs.jpg", alt: "Seabirds gathered on a cliff above the ocean", caption: "CLIFF COLONY", height: "sm:h-[220px]" },
-  { src: "/photos/coastal-swell.jpg", alt: "Ocean surf breaking against a rocky shoreline", caption: "COASTAL SWELL", height: "sm:h-[250px]" },
-  { src: "/photos/statue-of-liberty.jpg", alt: "Statue of Liberty above dark water and a cloudy sky", caption: "LIBERTY", height: "sm:h-[320px]" },
-  { src: "/photos/sea-lions-at-cove.jpg", alt: "Sea lions resting on pale rocks beside a sea cave", caption: "COVE", height: "sm:h-[220px]" },
+  { src: `${baseUrl}photos/seals-on-rocks.jpg`, alt: "Seals gathered on rocks beside clear water", caption: "RESTING PLACE", height: "sm:h-[220px]" },
+  { src: `${baseUrl}photos/kayaks-at-sea.jpg`, alt: "Kayakers crossing blue water", caption: "CROSSING", height: "sm:h-[250px]" },
+  { src: `${baseUrl}photos/sea-lion-ledge.jpg`, alt: "Sea lions resting on a pale coastal ledge", caption: "LEDGE", height: "sm:h-[220px]" },
+  { src: `${baseUrl}photos/seabirds-at-cliffs.jpg`, alt: "Seabirds gathered on a cliff above the ocean", caption: "CLIFF COLONY", height: "sm:h-[220px]" },
+  { src: `${baseUrl}photos/coastal-swell.jpg`, alt: "Ocean surf breaking against a rocky shoreline", caption: "COASTAL SWELL", height: "sm:h-[250px]" },
+  { src: `${baseUrl}photos/statue-of-liberty.jpg`, alt: "Statue of Liberty above dark water and a cloudy sky", caption: "LIBERTY", height: "sm:h-[320px]" },
+  { src: `${baseUrl}photos/sea-lions-at-cove.jpg`, alt: "Sea lions resting on pale rocks beside a sea cave", caption: "COVE", height: "sm:h-[220px]" },
 ];
 
 function Navigation({ isPhotography = false }) {
@@ -35,7 +37,7 @@ function HomePage() {
     <Navigation />
     <main>
       <section className="relative h-[360px] overflow-hidden border-b border-[#55544f] sm:h-[440px]" id="top">
-        <img className="h-full w-full object-cover object-center" src="/assets/pencil-mountain-hero.png" alt="Dithered mountain range" />
+        <img className="h-full w-full object-cover object-center" src={`${baseUrl}assets/pencil-mountain-hero.png`} alt="Dithered mountain range" />
         <p className="absolute bottom-4 left-5 z-10 text-xs font-light text-white sm:left-10">ALMATY → NEW YORK</p>
         <div className="absolute inset-x-5 top-1/2 z-10 -translate-y-1/2 text-center sm:inset-x-10">
           <p className="text-m font-bold tracking-[0.12em] text-[#deddd7]">Hello there, I'm</p>
@@ -80,7 +82,7 @@ function HomePage() {
       <section className="border-t border-[#55544f] px-5 py-[72px] sm:px-10 lg:px-40 xl:px-70" id="resume">
         <div className="mx-auto grid max-w-[35rem] items-start gap-10 sm:grid-cols-2 sm:gap-16">
           <div>
-            <a className="mt-5 inline-flex border border-[#d0cfc9] px-2 py-3 text-xs font-bold tracking-[0.1em] text-[#e8e7e2] transition hover:border-[#e8e7e2] hover:bg-[#e8e7e2] hover:text-[#20201e]" href="/resume.pdf" target="_blank" rel="noreferrer">
+            <a className="mt-5 inline-flex border border-[#d0cfc9] px-2 py-3 text-xs font-bold tracking-[0.1em] text-[#e8e7e2] transition hover:border-[#e8e7e2] hover:bg-[#e8e7e2] hover:text-[#20201e]" href={`${baseUrl}resume.pdf`} target="_blank" rel="noreferrer">
               VIEW RESUME ↗
             </a>
           </div>
